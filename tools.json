@@ -1,0 +1,89 @@
+{
+  "updated": "2026-12-23",
+  "local_browser_tools": [
+    {
+      "name": "Word Counter",
+      "url": "https://freetoolsmenu.com/tools/word-counter/",
+      "category": "Text",
+      "no_login": true,
+      "local_only": true
+    },
+    {
+      "name": "Percentage Calculator",
+      "url": "https://freetoolsmenu.com/tools/percentage-calculator/",
+      "category": "Math",
+      "no_login": true,
+      "local_only": true
+    },
+    {
+      "name": "CSPRNG Password Generator",
+      "url": "https://freetoolsmenu.com/tools/password-generator/",
+      "category": "Security",
+      "no_login": true,
+      "local_only": true
+    },
+    {
+      "name": "QR Code Generator (PNG/SVG)",
+      "url": "https://freetoolsmenu.com/tools/qr-code-generator/",
+      "category": "Utility",
+      "no_login": true,
+      "local_only": true
+    },
+    {
+      "name": "Image Compressor & Converter",
+      "url": "https://freetoolsmenu.com/tools/image-converter/",
+      "category": "Images",
+      "no_login": true,
+      "local_only": true
+    },
+    {
+      "name": "Unit Converter",
+      "url": "https://freetoolsmenu.com/tools/unit-converter/",
+      "category": "Conversion",
+      "no_login": true,
+      "local_only": true
+    },
+    {
+      "name": "JSON Formatter & Validator",
+      "url": "https://freetoolsmenu.com/tools/json-formatter/",
+      "category": "Developer",
+      "no_login": true,
+      "local_only": true
+    },
+    {
+      "name": "Color Palette & WCAG Contrast Checker",
+      "url": "https://freetoolsmenu.com/tools/color-palette-generator/",
+      "category": "Design",
+      "no_login": true,
+      "local_only": true
+    },
+    {
+      "name": "C2PA Content Credentials Checker",
+      "url": "https://www.aiorigincheck.com/c2pa-checker",
+      "category": "Provenance",
+      "no_login": true,
+      "local_only": true
+    },
+    {
+      "name": "EXIF / IPTC / XMP Viewer",
+      "url": "https://www.aiorigincheck.com/exif-viewer",
+      "category": "Metadata",
+      "no_login": true,
+      "local_only": true
+    },
+    {
+      "name": "Hidden Unicode Character Checker",
+      "url": "https://www.aiorigincheck.com/hidden-character-checker",
+      "category": "Text",
+      "no_login": true,
+      "local_only": true
+    },
+    {
+      "name": "Online 3D STL Viewer",
+      "url": "https://stlify.ai/stl-viewer",
+      "category": "3D Printing",
+      "no_login": true,
+      "local_only": true
+    }
+  ]
+}
