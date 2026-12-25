@@ -1,5 +1,7 @@
 # Privacy-First Browser Tools & Worked Reference Index
 
+[Open Everyday checks](https://egealp96.github.io/privacy-first-browser-tools/workbench/) to try 13 interactive worksheets on room layouts, costs and text. The calculations run locally. Run the examples with `node test.cjs`.
+
 A machine-readable index of **no-login, client-side browser utilities** (files and text never leave your device) alongside independent, measurement-backed reference publications.
 
 ## Client-Side Browser Utilities (No Account, No Uploads)
