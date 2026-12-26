@@ -26,6 +26,11 @@ A machine-readable index of **no-login, client-side browser utilities** (files a
 | **Launch Time Converter & Calendar** | Launch Planning | [toolsdebut.com/tools/product-hunt-launch-time](https://toolsdebut.com/tools/product-hunt-launch-time/) · [product-launch-calendar](https://toolsdebut.com/tools/product-launch-calendar/) |
 | **Directory Description Checker** | Launch Planning | [submitnewtools.com/tools/tool-description-checker](https://submitnewtools.com/tools/tool-description-checker/) |
 | **Room, Rug & Planter Calculators** | Home & Garden | [houselookbook.com/tools/bedroom-size-checker](https://houselookbook.com/tools/bedroom-size-checker/) · [decorlookbook.com/tools/rug-size-calculator](https://decorlookbook.com/tools/rug-size-calculator/) · [terraceideas.com/tools/planter-weight-calculator](https://terraceideas.com/tools/planter-weight-calculator/) |
+| **Car Lease vs. Buy & Money Factor Calculator** | Automotive Finance | [carreveals.com/tools/car-lease-vs-buy-calculator](https://carreveals.com/tools/car-lease-vs-buy-calculator/) |
+| **DisplayPort 2.1 vs. HDMI 2.1 Bandwidth Calculator** | PC Hardware | [rgbsetups.com/tools/display-bandwidth-calculator](https://rgbsetups.com/tools/display-bandwidth-calculator/) |
+| **LLM API & Prompt Caching Cost Calculator** | AI Development | [aitoolsmatchup.com/tools/llm-api-cost-calculator](https://aitoolsmatchup.com/tools/llm-api-cost-calculator/) |
+| **Merchant of Record & SaaS Fee Calculator** | SaaS Pricing | [toolsalternatives.com/tools/mor-fee-calculator](https://toolsalternatives.com/tools/mor-fee-calculator/) |
+| **Self-Hosted vs. Cloud SaaS 3-Year TCO Calculator** | Infrastructure | [freshtoolslist.com/tools/self-hosted-tco-calculator](https://freshtoolslist.com/tools/self-hosted-tco-calculator/) |
 
 ## Worked Reference Guides by Domain
 
@@ -67,5 +72,14 @@ A machine-readable index of **no-login, client-side browser utilities** (files a
 - **[SaaS auto-renewal traps: notice windows, uplift caps, and laws](https://freshtoolslist.com/blog/saas-auto-renewal-notice-windows-traps/)** — Benchmarks on 60–90 day SaaS auto-renewal cliffs, 3%–5% uplift caps, Zylo waste data, and statutory renewal laws after the 2025 FTC Click-to-Cancel vacatur.
 - **[Data portability and export formats: GDPR Art. 20 to EU Data Act](https://freshtoolslist.com/blog/data-portability-export-formats-eu-data-act/)** — Engineering and legal guide to vendor exits: EU Data Act Jan 12, 2027 zero-egress law, GDPR Art. 20, CCPA, and CSV vs JSON vs SQLite vs Parquet fidelity.
 - **[Deprecated APIs, runtimes, and TLS rules retiring in 2026–2027](https://freshtoolslist.com/blog/deprecated-apis-protocols-retiring-2026-2027/)** — Dated engineering tracker of APIs, auth protocols, TLS certificate limits (Ballot SC-081), AWS Lambda runtimes, and databases retiring across 2026–2027.
+
+## Open CSV Datasets (CC BY 4.0)
+- [2026-2027 EVs Under $50,000 Specs](https://carreveals.com/data/ev-under-50k-2027.csv)
+- [DisplayPort 2.1b vs. HDMI 2.1b Effective Payloads](https://rgbsetups.com/data/display-bandwidth-specs.csv)
+- [2026 US Statewide ADU Size Limits & Setbacks](https://houselookbook.com/data/us-state-adu-rules-2026.csv)
+- [Late-2026 OpenAI, Claude & Gemini API Token & Caching Pricing](https://aitoolsmatchup.com/data/llm-api-pricing-2026.csv)
+- [Merchant of Record & SaaS Billing Fee Schedules](https://toolsalternatives.com/data/mor-billing-fees-2026.csv)
+- [Open-Source Relicensing Tracker (BSL, SSPL, ELv2, FSL)](https://freshtoolslist.com/data/open-source-relicensing-tracker.csv)
+- [AI Tools Supporting C2PA Content Credentials](https://www.aiorigincheck.com/data/ai-tools-content-credentials.csv)
 
 Published by [LCD Media & Games](https://lcdmediagames.com/our-websites/).
