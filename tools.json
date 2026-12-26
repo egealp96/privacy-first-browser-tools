@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-26",
   "local_browser_tools": [
     {
       "name": "Word Counter",
@@ -84,6 +84,207 @@
       "category": "3D Printing",
       "no_login": true,
       "local_only": true
+    },
+    {
+      "name": "Split PDF (Client-Side)",
+      "url": "https://freetoolsmenu.com/tools/split-pdf/",
+      "category": "PDF",
+      "no_login": true,
+      "local_only": true
+    },
+    {
+      "name": "Merge PDF (Client-Side)",
+      "url": "https://freetoolsmenu.com/tools/merge-pdf/",
+      "category": "PDF",
+      "no_login": true,
+      "local_only": true
+    },
+    {
+      "name": "Photos to PDF Converter",
+      "url": "https://freetoolsmenu.com/tools/photos-to-pdf/",
+      "category": "PDF",
+      "no_login": true,
+      "local_only": true
+    },
+    {
+      "name": "Image Cropper (Aspect Ratio & Print)",
+      "url": "https://freetoolsmenu.com/tools/crop-image/",
+      "category": "Images",
+      "no_login": true,
+      "local_only": true
+    },
+    {
+      "name": "Title & Case Converter",
+      "url": "https://freetoolsmenu.com/tools/case-converter/",
+      "category": "Text",
+      "no_login": true,
+      "local_only": true
+    },
+    {
+      "name": "Product Hunt & Launch Time Converter",
+      "url": "https://toolsdebut.com/tools/product-hunt-launch-time/",
+      "category": "Launch Planning",
+      "no_login": true,
+      "local_only": true
+    },
+    {
+      "name": "Product Launch Calendar Builder",
+      "url": "https://toolsdebut.com/tools/product-launch-calendar/",
+      "category": "Launch Planning",
+      "no_login": true,
+      "local_only": true
+    },
+    {
+      "name": "Directory Description Length Checker",
+      "url": "https://submitnewtools.com/tools/tool-description-checker/",
+      "category": "Launch Planning",
+      "no_login": true,
+      "local_only": true
+    },
+    {
+      "name": "Bedroom Size & Code Checker",
+      "url": "https://houselookbook.com/tools/bedroom-size-checker/",
+      "category": "Architecture",
+      "no_login": true,
+      "local_only": true
+    },
+    {
+      "name": "Living Room Rug Size Calculator",
+      "url": "https://decorlookbook.com/tools/rug-size-calculator/",
+      "category": "Interior Design",
+      "no_login": true,
+      "local_only": true
+    },
+    {
+      "name": "Balcony Planter Weight Calculator",
+      "url": "https://terraceideas.com/tools/planter-weight-calculator/",
+      "category": "Gardening",
+      "no_login": true,
+      "local_only": true
+    }
+  ],
+  "llms_endpoints": {
+    "freetoolsmenu": {
+      "llms_txt": "https://freetoolsmenu.com/llms.txt",
+      "llms_full_txt": "https://freetoolsmenu.com/llms-full.txt"
+    },
+    "aiorigincheck": {
+      "llms_txt": "https://www.aiorigincheck.com/llms.txt",
+      "llms_full_txt": "https://www.aiorigincheck.com/llms-full.txt"
+    },
+    "toolsdebut": {
+      "llms_txt": "https://toolsdebut.com/llms.txt",
+      "llms_full_txt": "https://toolsdebut.com/llms-full.txt"
+    },
+    "submitnewtools": {
+      "llms_txt": "https://submitnewtools.com/llms.txt",
+      "llms_full_txt": "https://submitnewtools.com/llms-full.txt"
+    },
+    "freshtoolslist": {
+      "llms_txt": "https://freshtoolslist.com/llms.txt",
+      "llms_full_txt": "https://freshtoolslist.com/llms-full.txt"
+    }
+  },
+  "flagship_guides_dec_2026": [
+    {
+      "site": "freetoolsmenu.com",
+      "title": "A4 vs US Letter in PDFs: Dimensions, 72-Point Spec and Scaling Math",
+      "url": "https://freetoolsmenu.com/pdf-tools/a4-vs-us-letter-pdf-page-sizes/"
+    },
+    {
+      "site": "freetoolsmenu.com",
+      "title": "MB vs MiB and GB vs GiB: Why a 1 TB Drive Shows 931 GB",
+      "url": "https://freetoolsmenu.com/converters/mb-vs-mib-gb-vs-gib-storage-units/"
+    },
+    {
+      "site": "freetoolsmenu.com",
+      "title": "Title Case Rules Compared: AP vs APA 7th vs Chicago 18th vs MLA 9th",
+      "url": "https://freetoolsmenu.com/text-tools/title-case-rules-ap-apa-chicago-mla/"
+    },
+    {
+      "site": "freetoolsmenu.com",
+      "title": "Image Aspect Ratios & Print Crop Math: Why 4:3 Photos Lose Edges",
+      "url": "https://freetoolsmenu.com/image-tools/image-aspect-ratio-print-crop-math/"
+    },
+    {
+      "site": "freetoolsmenu.com",
+      "title": "PDF Upload Limits for USCIS, Courts & Email: Split & Base64 Math",
+      "url": "https://freetoolsmenu.com/pdf-tools/pdf-upload-size-limits-split-merge/"
+    },
+    {
+      "site": "toolsdebut.com",
+      "title": "Apple App Store review time, rejections, and expedited rules",
+      "url": "https://toolsdebut.com/blog/apple-app-store-review-time/"
+    },
+    {
+      "site": "toolsdebut.com",
+      "title": "macOS notarization vs Mac App Store: rules, fees, and speed",
+      "url": "https://toolsdebut.com/blog/macos-notarization-vs-mac-app-store/"
+    },
+    {
+      "site": "toolsdebut.com",
+      "title": "Shopify App Store review timeline, rules, and Built for Shopify",
+      "url": "https://toolsdebut.com/blog/shopify-app-store-review-requirements/"
+    },
+    {
+      "site": "toolsdebut.com",
+      "title": "WordPress Plugin Directory review queue, PCP checks, and rules",
+      "url": "https://toolsdebut.com/blog/wordpress-plugin-directory-review/"
+    },
+    {
+      "site": "toolsdebut.com",
+      "title": "VS Code Marketplace and Open VSX publishing limits and rules",
+      "url": "https://toolsdebut.com/blog/vs-code-marketplace-publishing-guide/"
+    },
+    {
+      "site": "submitnewtools.com",
+      "title": "Submit a SaaS to G2, Capterra, and TrustRadius: 2026 rules and fees",
+      "url": "https://submitnewtools.com/blog/submit-saas-g2-capterra-trustradius/"
+    },
+    {
+      "site": "submitnewtools.com",
+      "title": "Publish plugins on Slack, Notion, Raycast, Obsidian, and VS Code",
+      "url": "https://submitnewtools.com/blog/publish-app-slack-notion-raycast-obsidian-vscode/"
+    },
+    {
+      "site": "submitnewtools.com",
+      "title": "Publish packages on npm, PyPI, crates.io, and Docker Hub: exact limits",
+      "url": "https://submitnewtools.com/blog/publish-package-npm-pypi-crates-docker-hub/"
+    },
+    {
+      "site": "submitnewtools.com",
+      "title": "Directory submission assets: copy limits, screenshots, and Open Graph",
+      "url": "https://submitnewtools.com/blog/directory-listing-assets-copy-screenshots-opengraph/"
+    },
+    {
+      "site": "submitnewtools.com",
+      "title": "Track directory referrals and backlinks with UTM parameters in GA4",
+      "url": "https://submitnewtools.com/blog/track-directory-referrals-backlinks-utm-parameters/"
+    },
+    {
+      "site": "freshtoolslist.com",
+      "title": "Open-source relicensing tracker: BSL, SSPL, ELv2, and forks",
+      "url": "https://freshtoolslist.com/blog/open-source-relicensing-bsl-sspl-tracker/"
+    },
+    {
+      "site": "freshtoolslist.com",
+      "title": "Self-hosted vs cloud SaaS TCO: break-even math and seat thresholds",
+      "url": "https://freshtoolslist.com/blog/self-hosted-vs-cloud-saas-tco-math/"
+    },
+    {
+      "site": "freshtoolslist.com",
+      "title": "SaaS auto-renewal traps: notice windows, uplift caps, and laws",
+      "url": "https://freshtoolslist.com/blog/saas-auto-renewal-notice-windows-traps/"
+    },
+    {
+      "site": "freshtoolslist.com",
+      "title": "Data portability and export formats: GDPR Art. 20 to EU Data Act",
+      "url": "https://freshtoolslist.com/blog/data-portability-export-formats-eu-data-act/"
+    },
+    {
+      "site": "freshtoolslist.com",
+      "title": "Deprecated APIs, runtimes, and TLS rules retiring in 2026–2027",
+      "url": "https://freshtoolslist.com/blog/deprecated-apis-protocols-retiring-2026-2027/"
     }
   ]
 }
